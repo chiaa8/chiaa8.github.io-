@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiara Portofolio</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            overflow-x:hidden;
+        }
+
+        /* NAVBAR */
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            padding:18px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            backdrop-filter:blur(12px);
+            background:rgba(225, 225, 225, 0.75);
+            box-shadow:0 4px 20px rgba(5, 25, 81, 0.15);
+            z-index:1000;
+        }
+
+        nav h2{
+            font-family:'Playfair Display', serif;
+            color:rgb(5, 0, 0);
+            font-size:28px;
+            font-weight:700;
+        }
+
+        nav ul{
+            display:flex;
+            gap:28px;
+            list-style:none;
+        }
+
+        nav a{
+            color:black;
+            text-decoration:none;
+            font-size:15px;
+            font-weight:500;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#041257;
+            transform:translateY(-2px);
+        }
+
+        /* SECTION */
+        .section{
+            min-height:100vh;
+            padding:120px 8%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .content{
+            max-width:1100px;
+            width:100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:60px;
+        }
+
+        .reverse{
+            flex-direction:row-reverse;
+        }
+
+        /* PROFILE IMAGE */
+        .profile{
+            width:230px;
+            height:230px;
+            object-fit:cover;
+            border-radius:50%;
+            border:5px solid rgba(255, 255, 255, 0.8);
+            box-shadow:0 10px 30px rgba(2, 17, 67, 0.25);
+            transition:0.4s;
+        }
+
+        .profile:hover{
+            transform:scale(1.05);
+        }
+
+        /* CARD */
+        .paper{
+            max-width:500px;
+            padding:35px;
+            border-radius:25px;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            box-shadow:0 10px 35px rgba(0,0,0,0.15);
+        }
+
+        .paper h1{
+            font-family:'Playfair Display', serif;
+            font-size:42px;
+            margin-bottom:18px;
+            color:#093967;
+        }
+
+        .paper p{
+            font-size:16px;
+            line-height:1.8;
+            color:#333;
+        }
+
+        /* BUTTON */
+        .btn-3d{
+            display:inline-block;
+            margin-top:25px;
+            padding:14px 40px;
+            border-radius:30px;
+            background:#8856ad;
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+            box-shadow:0 6px 0 #3b1d1d;
+            transition:0.2s;
+        }
+
+        .btn-3d:hover{
+            transform:translateY(-3px);
+        }
+
+        .btn-3d:active{
+            transform:translateY(6px);
+            box-shadow:0 0;
+        }
+
+        /* SOCIAL BUTTONS */
+        .socials{
+            margin-top:20px;
+            display:flex;
+            gap:12px;
+            flex-wrap:wrap;
+        }
+
+        .socials a{
+            text-decoration:none;
+            color:#9d47cf;
+            background:white;
+            padding:10px 18px;
+            border-radius:15px;
+            transition:0.3s;
+            font-size:14px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .socials a:hover{
+            transform:translateY(-4px);
+            background:#4e959e;
+            color:rgb(105, 13, 128);
+        }
+
+        /* BACKGROUND */
+        #about, #dream, #extra{
+            background:linear-gradient(135deg,#e7e7e5,#04245f);
+        }
+
+        #hobby, #education-history{
+            background:linear-gradient(135deg,#4c044f,#e7ddd0);
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:900px){
+            .content,
+            .reverse{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            nav{
+                flex-direction:column;
+                gap:10px;
+            }
+
+            nav ul{
+                gap:15px;
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .profile{
+                width:180px;
+                height:180px;
+            }
+
+            .paper h1{
+                font-size:34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Chiara C</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobby">Hobby</a></li>
+            <li><a href="#dream">Dream</a></li>
+            <li><a href="#education-history">Education</a></li>
+            <li><a href="#extra">Muah </a></li>
+        </ul>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="content">
+            <img src="chi.jpeg" class="profile" alt="Foto Chiara">
+
+            <div class="paper">
+                <h1>About Me</h1>
+                <p>
+                    Hai semuanya, kenalin nama aku 
+                    <b>Chiara Callysta</b>.
+                    Kalian bisa panggil aku Chia, atau Cici
+                    Aku lahir tanggal 04 April 2011.
+                    Aku anak ketiga dari tiga bersaudara
+                </p>
+
+                <a href="#hobby" class="btn-3d">Start</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOBBY -->
+    <section id="hobby" class="section">
+        <div class="content reverse">
+            <img src="hoby.jpeg" class="profile" alt="Hobby">
+
+            <div class="paper">
+                <h1>My Hobby</h1>
+                <p>
+                    Hobby aku ada dua, yaitu melukis dan berenang
+                    tapi aku lebih sering berenang dari pada melukis
+                       
+                </p>
+
+                <a href="#dream" class="btn-3d">Next</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DREAM -->
+    <section id="dream" class="section">
+        <div class="content">
+            <img src="dream.jpeg" class="profile" alt="Dream">
+
+            <div class="paper">
+                <h1>My Dream</h1>
+                <p>
+                    Aku berharap jadi <b>Kowal</b> atau <b> Polwan Komjen </b>
+                    
+                </p>
+
+                <a href="#education-history" class="btn-3d">Next</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education-history" class="section">
+        <div class="content reverse">
+            <img src="sch.jpeg" class="profile" alt="School">
+
+            <div class="paper">
+                <h1>Education History</h1>
+                <p>
+                    TK : Nurussaadah Tridaya Sakti <br>
+                    SD : -SDN 01 Tridaya Sakti (kalo ga salah)
+                         -MI YAPINK 08
+                         - SDIT BIAS GIWANGAN
+                         - SDIT AD-DAMAWIYAH <br>
+                    SMP : SMPIT Fitrah Hanniah <br>
+                    SMA : InshaAllah SMA Nurul Fajri <br>
+                </p>
+
+                <a href="#extra" class="btn-3d">Next</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXTRA -->
+    <section id="extra" class="section">
+        <div class="content">
+            <img src="sza.jpeg" class="profile" alt="More About Me">
+
+            <div class="paper">
+                <h1>Muah</h1>
+                <p>
+                    Jujur disini seru sih,susah, senang, campur aduk deh
+                    solid banget sih nih kelas, semoga aja kalo udah lulus 
+                    kita masih bisa kumpul kumpul ya. Sehat sehat kalian. see you 
+                </p>
+
+                
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klik Here</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+        }
+
+        #gambar {
+            display: none;
+            margin-top: 20px;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        .instagram {
+            margin-top: 30px;
+        }
+
+        .instagram a {
+            text-decoration: none;
+            color: rgb(229, 128, 243);
+            font-weight: bold;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="instagram">
+        <p>Follow Instagram aku:</p>
+        
+    <a href="https://instagram.com/tupaicii" target="_blank">@tupaicii</a>
+    </div>
+
+
+</body>
+</html>
